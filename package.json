@@ -6,7 +6,7 @@
   "license": "UNLICENSED",
   "main": "src/main/main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node src/server.js",
     "pack:win": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win --dir",
     "dist:win": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win nsis",
     "dist:portable": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win portable --config.win.artifactName=\"EEE Competitive Quiz-Portable-${version}-${arch}.${ext}\""
