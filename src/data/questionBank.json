@@ -1,0 +1,115 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which data structure uses FIFO order?",
+      "image": null,
+      "options": [
+        { "id": "q1o1", "text": "Stack", "isCorrect": false },
+        { "id": "q1o2", "text": "Queue", "isCorrect": true },
+        { "id": "q1o3", "text": "Tree", "isCorrect": false },
+        { "id": "q1o4", "text": "Graph", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "What is the output type of 5 / 2 in JavaScript?",
+      "image": null,
+      "options": [
+        { "id": "q2o1", "text": "Integer", "isCorrect": false },
+        { "id": "q2o2", "text": "Float/Number", "isCorrect": true },
+        { "id": "q2o3", "text": "Boolean", "isCorrect": false },
+        { "id": "q2o4", "text": "String", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Which SQL clause is used to filter rows?",
+      "image": null,
+      "options": [
+        { "id": "q3o1", "text": "ORDER BY", "isCorrect": false },
+        { "id": "q3o2", "text": "GROUP BY", "isCorrect": false },
+        { "id": "q3o3", "text": "WHERE", "isCorrect": true },
+        { "id": "q3o4", "text": "HAVING", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Which HTTP status code means Not Found?",
+      "image": null,
+      "options": [
+        { "id": "q4o1", "text": "200", "isCorrect": false },
+        { "id": "q4o2", "text": "301", "isCorrect": false },
+        { "id": "q4o3", "text": "404", "isCorrect": true },
+        { "id": "q4o4", "text": "500", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Which keyword declares a constant in JavaScript?",
+      "image": null,
+      "options": [
+        { "id": "q5o1", "text": "let", "isCorrect": false },
+        { "id": "q5o2", "text": "var", "isCorrect": false },
+        { "id": "q5o3", "text": "const", "isCorrect": true },
+        { "id": "q5o4", "text": "static", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "What is the binary of decimal 10?",
+      "image": null,
+      "options": [
+        { "id": "q6o1", "text": "1010", "isCorrect": true },
+        { "id": "q6o2", "text": "1001", "isCorrect": false },
+        { "id": "q6o3", "text": "1110", "isCorrect": false },
+        { "id": "q6o4", "text": "1100", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Which is a NoSQL database?",
+      "image": null,
+      "options": [
+        { "id": "q7o1", "text": "PostgreSQL", "isCorrect": false },
+        { "id": "q7o2", "text": "MongoDB", "isCorrect": true },
+        { "id": "q7o3", "text": "Oracle", "isCorrect": false },
+        { "id": "q7o4", "text": "MySQL", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "Which method converts JSON text to object in JS?",
+      "image": null,
+      "options": [
+        { "id": "q8o1", "text": "JSON.stringify()", "isCorrect": false },
+        { "id": "q8o2", "text": "JSON.parse()", "isCorrect": true },
+        { "id": "q8o3", "text": "parseJSON()", "isCorrect": false },
+        { "id": "q8o4", "text": "toObject()", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "In OOP, inheritance is used for?",
+      "image": null,
+      "options": [
+        { "id": "q9o1", "text": "Code reuse", "isCorrect": true },
+        { "id": "q9o2", "text": "Compilation speed", "isCorrect": false },
+        { "id": "q9o3", "text": "Memory cleanup", "isCorrect": false },
+        { "id": "q9o4", "text": "Database join", "isCorrect": false }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Which protocol is used to securely browse websites?",
+      "image": null,
+      "options": [
+        { "id": "q10o1", "text": "HTTP", "isCorrect": false },
+        { "id": "q10o2", "text": "FTP", "isCorrect": false },
+        { "id": "q10o3", "text": "HTTPS", "isCorrect": true },
+        { "id": "q10o4", "text": "SMTP", "isCorrect": false }
+      ]
+    }
+  ]
+}
+

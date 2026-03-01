@@ -1,0 +1,59 @@
+{
+  "name": "exam-kiosk-app",
+  "version": "1.0.0",
+  "description": "Windows-focused competitive exam interface with timer, auto-submit, and MongoDB result storage.",
+  "author": "Exam Team",
+  "license": "UNLICENSED",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:win": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win --dir",
+    "dist:win": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win nsis",
+    "dist:portable": "set CSC_IDENTITY_AUTO_DISCOVERY=false&& electron-builder --win portable --config.win.artifactName=\"EEE Competitive Quiz-Portable-${version}-${arch}.${ext}\""
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.10.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.eee.quiz.kiosk",
+    "productName": "EEE Competitive Quiz",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": ".env.example",
+        "to": ".env.example"
+      }
+    ],
+    "win": {
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "EEE Competitive Quiz"
+    }
+  }
+}

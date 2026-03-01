@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EEE Competitive Quiz</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="top-bar">
+        <h1>EEE Competitive Quiz</h1>
+        <div id="timerText" class="timer hidden">00:00</div>
+      </header>
+
+      <section id="bootSection" class="card">
+        <h2>System Check</h2>
+        <p id="bootStatus">Connecting to exam services...</p>
+      </section>
+
+      <section id="loginSection" class="card hidden">
+        <h2>Candidate Login</h2>
+        <form id="loginForm" class="form-grid">
+          <label for="rollNumber">Roll Number (10 characters)</label>
+          <input
+            id="rollNumber"
+            name="rollNumber"
+            type="text"
+            maxlength="10"
+            minlength="10"
+            autocomplete="off"
+            required
+          />
+
+          <label for="accessCode">Exam Access Code</label>
+          <input id="accessCode" name="accessCode" type="password" autocomplete="off" required />
+
+          <button id="loginBtn" type="submit">Continue</button>
+        </form>
+        <p id="loginError" class="error hidden"></p>
+      </section>
+
+      <section id="instructionSection" class="card hidden">
+        <h2>Instructions</h2>
+        <ul class="instruction-list">
+          <li>Exam will run in locked mode after clicking Start.</li>
+          <li>Exam duration is fixed; timer is shown on top-right.</li>
+          <li>Questions and options are shuffled for each attempt.</li>
+          <li>When timer ends, your exam auto-submits.</li>
+          <li>Do not close/minimize the app during exam.</li>
+        </ul>
+        <button id="startExamBtn" class="primary-btn">Start Exam</button>
+      </section>
+
+      <section id="examSection" class="card hidden">
+        <div class="exam-layout">
+          <div class="question-pane">
+            <div class="question-header">
+              <h3 id="questionCountText">Question 1</h3>
+            </div>
+            <p id="questionText" class="question-text"></p>
+            <div id="questionImageWrap" class="hidden">
+              <img id="questionImage" alt="Question visual" />
+            </div>
+            <form id="optionForm" class="option-list"></form>
+            <p id="examNotice" class="notice hidden"></p>
+
+            <div class="actions">
+              <button id="prevBtn" type="button">Previous</button>
+              <button id="saveNextBtn" type="button">Save &amp; Next</button>
+              <button id="submitBtn" type="button" class="danger-btn">Submit Exam</button>
+            </div>
+          </div>
+
+          <aside class="palette-pane">
+            <h4>Question Palette</h4>
+            <div id="questionPalette" class="palette-grid"></div>
+            <p id="paletteSummary" class="palette-summary"></p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="resultSection" class="card hidden">
+        <h2>Exam Submitted</h2>
+        <p id="submitModeText"></p>
+        <div class="result-grid">
+          <p>Total Questions: <strong id="resultTotal"></strong></p>
+          <p>Answered: <strong id="resultAnswered"></strong></p>
+          <p>Unanswered: <strong id="resultUnanswered"></strong></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
